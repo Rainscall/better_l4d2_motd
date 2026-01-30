@@ -7,6 +7,11 @@ const config = {
     backend: {
         endpoint: '//192.140.166.155:88/backend',
     },
+    qqGroup: {
+        url: 'https://qm.qq.com/q/5VQIBzyzGE',
+        name: '[✓✓✓✗] c5m1 求生中窝喵～',
+        id: '1023058416'
+    },
 }
 
 const entryNode = config.entryNode;

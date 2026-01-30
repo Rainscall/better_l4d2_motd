@@ -1,3 +1,5 @@
+import TextEncoding from "text-encoding";
+
 export function resize() {
     const element = document.getElementsByClassName('fullVh');
     for (let i = 0; i < element.length; i++) {
@@ -98,3 +100,6 @@ window.requestAnimationFrame =
     window.webkitRequestAnimationFrame ||
     window.oRequestAnimationFrame ||
     window.msRequestAnimationFrame;
+
+window.TextEncoder = window.TextEncoder || TextEncoding.TextEncoder
+window.TextDecoder = window.TextDecoder || TextEncoding.TextDecoder
