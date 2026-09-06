@@ -30,8 +30,7 @@ export async function home() {
   subtitle.classList.add("subtitle");
 
   text.innerHTML = `
-    <a href='https://steamcommunity.com/groups/imaginari'>steam组链接</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-    <a href='http://111.180.189.36:88/maplist.html' class='upRight'>三方图支持列表</a><br />
+    <a href='https://steamcommunity.com/groups/imaginari'>steam组链接</a><br />
     `;
   text.classList.add("text");
 

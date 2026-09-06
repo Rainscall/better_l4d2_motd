@@ -5,7 +5,7 @@ const config = {
   entryNode: document.body,
   base: base,
   backend: {
-    endpoint: "//192.140.166.155:88/backend",
+    endpoint: "//117.72.169.181:88/backend",
   },
   adArea: {
     url: "https://www.kitasoda.com",
